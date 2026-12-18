@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+faqs_backup.csv
+.env
+.streamlit/secrets.toml
